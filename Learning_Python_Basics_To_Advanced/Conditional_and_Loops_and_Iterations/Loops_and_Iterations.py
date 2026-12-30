@@ -22,3 +22,16 @@ for num in nums:
     else:
         print(num)
 
+
+print("Learning about break, continue and pass")
+for i in range(1, 11):
+    if i == 3:
+        pass  # Do nothing; continue normally
+    if i == 5:
+        continue  # Skip the current iteration
+    if i == 8:
+        break  # Terminate the loop
+    print(i)
+
+print("Loop completed!")
+
